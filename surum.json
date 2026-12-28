@@ -1,6 +1,6 @@
 {
- "v": "1.9",
- "sha": "e5d6fd2a377b57f958526d9ef31f4287740152826431ee4e5ef86f8e6cc601c6",
- "not": "Uygulama içinden ilk güncelleme.\nBundan sonra yeni özellikler buradan gelecek, dosya indirmene gerek yok.",
- "imza": "Hyx9XaTRzy5jeH95p7QRLzjTztQN+/ACcO14z8HbAQy20TXt4l9rtFWI0o8NcEoOZaQcHVVyArCmcgOVsHY9Ag=="
+ "v": "1.10",
+ "sha": "6d0ea84f8184c49f130ad46797a374d218bd7ebddd2b3a38fd229e07e3296cd4",
+ "not": "Yeni Kumanda sayfası:\n• Şimdi çalıyor: şarkı, kapak, ileri/geri\n• Ses çıkışını değiştir\n• Ekran düzeni: basılı tutup kaydet, dokununca geri gelsin\n• Uyku, yeniden başlat, kapat, ekranları kapat\nBilgisayar kapalıyken iPad'de \"Bilgisayarı aç\" düğmesi çıkar.",
+ "imza": "ZC07SfI6E76kn6gYr7ANrXK+LQukRI5QiMBqVa2yAnQmBrBQ4J5b/QCK3bt2UuTM+Mks0c0L/RBlLO4F6G6zAA=="
 }
