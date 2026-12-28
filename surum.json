@@ -1,6 +1,6 @@
 {
- "v": "1.10",
- "sha": "6d0ea84f8184c49f130ad46797a374d218bd7ebddd2b3a38fd229e07e3296cd4",
- "not": "Yeni Kumanda sayfası:\n• Şimdi çalıyor: şarkı, kapak, ileri/geri\n• Ses çıkışını değiştir\n• Ekran düzeni: basılı tutup kaydet, dokununca geri gelsin\n• Uyku, yeniden başlat, kapat, ekranları kapat\nBilgisayar kapalıyken iPad'de \"Bilgisayarı aç\" düğmesi çıkar.",
- "imza": "ZC07SfI6E76kn6gYr7ANrXK+LQukRI5QiMBqVa2yAnQmBrBQ4J5b/QCK3bt2UuTM+Mks0c0L/RBlLO4F6G6zAA=="
+ "v": "1.11",
+ "sha": "c6cc3d74ae7d66b6e8cb8ad1eab05b1f44ac7984480d10492f19fb05764ef1f3",
+ "not": "Kumanda sayfasına \"Ekranları aç\" tuşu geldi.",
+ "imza": "1g9S+ZIBTSvbhW7BNMOL3YNlqdoebzSdkbtn5ZczShaQgjMyxpzRURT8RsYuabayvQBkB/j9mg1cqvEpOfnaBw=="
 }
