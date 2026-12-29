@@ -1,6 +1,6 @@
 {
- "v": "1.12",
- "sha": "301d17882c19fc592d2b76b3f829e1c67d74d4c1bbf06d9513e779af68a27582",
- "not": "\"Güncelleme var mı bak\" artık sonucu düğmenin üstünde söylüyor, yeni sürüm varsa hemen açıyor.\n1.10'dan geliyorsan Kumanda sayfasına \"Ekranları aç\" tuşu da gelir.",
- "imza": "3v+NxuDN/EJHD6rfne5kwOVjWz/XcF8sLycbrvA3XTKq7aGuTXRd+37M2SXgAvQH9cyeC08tgmkqhrmmQQ+yDA=="
+ "v": "1.13",
+ "sha": "d5f1495d589871f6a8f14356a9655fb811f170f9fd142d3081c9752c7bb9dea2",
+ "not": "Üstte Günlük ve Yayın düğmesi var. Günlük modda yayın sayfaları gizlenir, Yayın modunda hepsi açılır. Tekrar eden tuşlar kaldırıldı: müzik Kumanda'da, sahneler Yayın'da. Maç ile Turnuva tek sayfa oldu.",
+ "imza": "SdOP3fYlyG/GzI1TTZFeRpiWPFZyfOE2kFWjBJbIOiASpWCvtFhPA6AOEajqpJGJlrljMlaJtkaoB3B7Bj/QDA=="
 }
