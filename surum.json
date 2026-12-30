@@ -1,6 +1,6 @@
 {
- "v": "1.15",
- "sha": "10c5eb50887956d0b64538e6d66955c76114ed4e4a998f78b95e1b057ecd9588",
- "not": "Sunum moduna ARN Animasyonu tuşu geldi: seçtiğin ekranda tam ekran oynar. Ekranı değiştirmek için tuşa basılı tut.",
- "imza": "a6shGpHbrldxlubQsYLQjnhzuK8rzwqXh7q7VPJ6Yp2hhTwT6XkOz30tJSN2uCpCTQma6Azrbd/9YvlJrEcNCw=="
+ "v": "1.16",
+ "sha": "f1d6e5f420ec2db2e82fb2bbcb9aa3a1cb20c89effe93b0546c38e8d0a1b25c7",
+ "not": "ARN animasyonu artık bekleme ekranı: sessiz ve durmadan döner, istersen bütün ekranlarda. Tuşa tekrar basınca veya ekrana tıklayınca kapanır.",
+ "imza": "plSypHGSOS4LVBdVXQrmsx1vrmbXYugitXHcKBgMJwDpAnpPF6jbw6O70YxXs5peluNBFlTuK99i5e3K7UDMCg=="
 }
