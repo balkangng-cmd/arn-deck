@@ -1,6 +1,6 @@
 {
- "v": "1.14",
- "sha": "21230e45b1298c4aea7deaccd55aec57af289732dd7510a990d4f5c18c8f5720",
- "not": "Üste Sunum modu geldi: slaytları iPad'den değiştir, ekranı karart, süreni takip et.",
- "imza": "LntPxUVvSBZ3uEvA8soPqlKrAQDQTpHpL50pGz4p03DouuJRgIC0K8UGS/M2ATJFSqpZLWzQRHj+aAsZjgvMBw=="
+ "v": "1.15",
+ "sha": "10c5eb50887956d0b64538e6d66955c76114ed4e4a998f78b95e1b057ecd9588",
+ "not": "Sunum moduna ARN Animasyonu tuşu geldi: seçtiğin ekranda tam ekran oynar. Ekranı değiştirmek için tuşa basılı tut.",
+ "imza": "a6shGpHbrldxlubQsYLQjnhzuK8rzwqXh7q7VPJ6Yp2hhTwT6XkOz30tJSN2uCpCTQma6Azrbd/9YvlJrEcNCw=="
 }
